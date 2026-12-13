@@ -1,27 +1,36 @@
 <h1 align="center">Super Mario World - Smash</h1>
 
-<p align="center"><strong>v0.27.1 &nbsp; · &nbsp; By ZealotMedia &nbsp; · &nbsp; SNES &nbsp; · &nbsp; 25 fighters</strong></p>
+<p align="center"><strong>v0.27.5 &nbsp; · &nbsp; By ZealotMedia &nbsp; · &nbsp; SNES &nbsp; · &nbsp; 25 fighters</strong></p>
 
-Ride Yoshi as Earthworm Jim, throw a Hadouken at Kirby or climb Iggy’s castle fence as Sonic. Pick one fighter for the original Super Mario World campaign and the rest can turn up as rivals. You know where the first Koopa used to be. Who’s waiting there this time?
+Diddy Kong has a barrel. Kirby is in the way. Can you get it past Kirby and hit Sonic on the other side?
+
+Pick one of 25 SNES and Mega Drive fighters for the original Super Mario World campaign. The others can take the place of ordinary enemies, bringing their own moves to familiar levels. Or jump straight into Practice and see how long you last against a growing crowd.
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/copperfieldmedia/super-mario-world-smash/f56ceba4c3eb58a9186e3076cd80b22c64914c10/Super%20Mario%20World%20-%20Smash.sfc"><img src="https://img.shields.io/badge/Download_ROM-SFC_%C2%B7_4_MiB-ffdf62?style=for-the-badge&amp;labelColor=211c32" height="42" alt="Download the v0.27.1 ROM · SFC · 4 MiB"></a>
+  <a href="https://raw.githubusercontent.com/copperfieldmedia/super-mario-world-smash/8c1faada0adf20e93765b00ac3e90f7064955692/Super%20Mario%20World%20-%20Smash.sfc"><img src="https://img.shields.io/badge/Download_ROM-SFC_%C2%B7_4_MiB-ffdf62?style=for-the-badge&amp;labelColor=211c32" height="42" alt="Download the v0.27.5 ROM · SFC · 4 MiB"></a>
   &nbsp;
-  <a href="https://raw.githubusercontent.com/copperfieldmedia/super-mario-world-smash/f56ceba4c3eb58a9186e3076cd80b22c64914c10/fighter-art.zip"><img src="https://img.shields.io/badge/Download_texture_pack-ZIP_%C2%B7_40.5_MiB-d8c7ff?style=for-the-badge&amp;labelColor=211c32" height="42" alt="Download the optional texture pack for v0.27.1 · ZIP · 40.5 MiB"></a>
+  <a href="https://raw.githubusercontent.com/copperfieldmedia/super-mario-world-smash/8c1faada0adf20e93765b00ac3e90f7064955692/fighter-art.zip"><img src="https://img.shields.io/badge/Download_texture_pack-ZIP_%C2%B7_40.5_MiB-d8c7ff?style=for-the-badge&amp;labelColor=211c32" height="42" alt="Download the optional texture pack for v0.27.5 · ZIP · 40.5 MiB"></a>
 </p>
 
-<p align="center">The ROM plays on its own. If you already have the v0.27 texture pack, you only need the new ROM.</p>
+<p align="center">The ROM plays on its own. If you already have the v0.27 texture pack, download just the new ROM. Keep the same filename to continue your in-game save.</p>
 
 <p align="center">
-  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v0271/title.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v0271/title.png" width="48%" alt="Earthworm Jim and Donkey Kong on the v0.27.1 title screen."></a>
-  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v027/select.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v027/select.png" width="48%" alt="Fighter Select with Earthworm Jim highlighted."></a>
+  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v0275/title.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v0275/title.png" width="48%" alt="Earthworm Jim faces Donkey Kong on the Super Mario World - Smash v0.27.5 title screen."></a>
+  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v0275/select.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v0275/select.png" width="48%" alt="Crono highlighted on the 25-fighter selection grid."></a>
 </p>
 
-<p align="center"><strong><a href="https://super-mario-world-smash.copperfield222.chatgpt.site/">Game page</a> &nbsp; · &nbsp; <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/#screenshots">Screenshot gallery</a> &nbsp; · &nbsp; <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v0271/jim-practice.mp4">Watch Jim score 14 KOs</a></strong></p>
+<p align="center"><strong><a href="https://super-mario-world-smash.copperfield222.chatgpt.site/">Game page</a> &nbsp; · &nbsp; <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/#screenshots">Full screenshot gallery</a> &nbsp; · &nbsp; <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v0271/jim-practice.mp4">Jim’s 14-KO run (v0.27.1)</a></strong></p>
 
-## What changed in v0.27.1
+## What changed in v0.27.5
 
-Rival attacks now keep their own colours in Classic and Enhanced modes. When Ryu and Luigi fire together, you’ll see a blue Hadouken and an orange fireball. Both used to turn pink.
+- **Smoother crowded battles.** Classic and Enhanced each completed 59,440 updates in 59,440 PAL frames across six Snes9x 2010 tests. These included twelve projectiles in flight at once and nine minutes of Practice with Earthworm Jim, Crono and Link.
+- **Closer rivals get the first move.** In a group of seven or eight, the closest three can start special moves. At nine to twelve, the closest two can attack while the others close in. Watch for the wind-up before a shot.
+- **Better contact on barrel throws.** Diddy’s barrel now checks how tall a rival is in their current pose. A close throw can catch a shoulder as the barrel rises.
+
+<p align="center">
+  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v0275/barrel.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v0275/barrel.png" width="48%" alt="Diddy throws a barrel towards Kirby, Mega Man X and Sonic on Yoshi’s Island."></a>
+  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v0275/arena.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v0275/arena.png" width="48%" alt="Crono stands under the gold P1 marker as twelve rivals fill the Practice arena."></a>
+</p>
 
 ## Two ways to play
 
@@ -30,29 +39,29 @@ Rival attacks now keep their own colours in Classic and Enhanced modes. When Ryu
 **Practice** — Press **L** at the title for a quick run without using a save slot. Start with three HP and one rival. Every four KOs or 20 seconds, the arena can send in another opponent, up to twelve at once. Press **R** at the title to compare the personal bests of all 25 fighters.
 
 <p align="center">
-  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v0271/rivals.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v0271/rivals.png" width="48%" alt="Link faces Luigi’s orange fireball and Ryu’s blue Hadouken on the same screen."></a>
-  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v027/arena.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v027/arena.png" width="48%" alt="The gold P1 marker tracks Jim in a twelve-rival wave."></a>
+  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v0275/yoshi.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v0275/yoshi.png" width="48%" alt="Samus and a green Yoshi leap over a red berry."></a>
+  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v0275/castle.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v0275/castle.png" width="48%" alt="Tails scales a wire fence in Iggy’s Castle above a pool of lava."></a>
 </p>
 
 ## Fighter highlights
 
-- Jim takes on a rotating cast in the opening demo. Rivals can land hits, trade shots and knock each other out.
-- Every fighter has a selection sound and two course-clear routines. Jim still says “Groovy!” on his first clear. His second gets a double leap and “Whoopee!”
-- Rivals spread out in crowded practice rounds. The gold **P1** marker follows you through the scrum, even when you flash after a hit.
-- Underwater lightning leaves a trail of bubbles. Your explosions burst into stars, while rival bombs open into hollow diamonds.
+- Ride Yoshi as Samus. If you get knocked off, catch him before he runs away.
+- Hold a direction on the D-pad to aim Ryu’s Hadouken. Press **R** to fire.
+- Send a wave of PK Rockin’ through the water as Ness with **L**.
+- Every fighter has two course-clear celebrations. Jim’s first gets a “Groovy!” and his second gets a double leap and “Whoopee!”
 
 <p align="center">
-  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v027/lightning.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v027/lightning.png" width="48%" alt="Crono sends lightning through the water."></a>
-  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v027/victory.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v027/victory.png" width="48%" alt="Link holds up a heart after clearing a course."></a>
+  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v0275/ness.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v0275/ness.png" width="48%" alt="Ness sends a pink wave of energy through a school of fish underwater."></a>
+  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v0275/hadouken.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v0275/hadouken.png" width="48%" alt="Ryu fires a blue Hadouken towards Sonic, Earthworm Jim and Kirby."></a>
 </p>
 
-*These are in-game captures with the v0.27 texture pack. The fight with Luigi and Ryu, twelve-rival wave and Link’s finish were set up in the emulator. Select any image for the full frame.*
+*All screenshots are from v0.27.5 with the optional texture pack. Some encounters and the twelve-rival wave were set up in Snes9x. Select a screenshot to see the full frame.*
 
 ## Start playing
 
-1. Download [Super Mario World - Smash.sfc](https://raw.githubusercontent.com/copperfieldmedia/super-mario-world-smash/f56ceba4c3eb58a9186e3076cd80b22c64914c10/Super%20Mario%20World%20-%20Smash.sfc) and open it in your SNES emulator.
+1. Download [Super Mario World - Smash.sfc](https://raw.githubusercontent.com/copperfieldmedia/super-mario-world-smash/8c1faada0adf20e93765b00ac3e90f7064955692/Super%20Mario%20World%20-%20Smash.sfc) and open it in your SNES emulator.
 2. Pick an empty file. Highlight a fighter with the **D-pad**, then press **A** or **Start** to commit. Press **L** first to try that fighter in Practice.
-3. For more detailed sprites, use an HD-pack-compatible Snes9x 2010 core. Create a folder called `Super Mario World - Smash.hdpack` beside the ROM. Extract the matching [fighter-art.zip](https://raw.githubusercontent.com/copperfieldmedia/super-mario-world-smash/f56ceba4c3eb58a9186e3076cd80b22c64914c10/fighter-art.zip) directly into it. The folder should contain `hires.txt` and 63 PNG files.
+3. For more detailed sprites, use an HD-pack-compatible Snes9x 2010 core. Create a folder called `Super Mario World - Smash.hdpack` beside the ROM. Extract the matching [fighter-art.zip](https://raw.githubusercontent.com/copperfieldmedia/super-mario-world-smash/8c1faada0adf20e93765b00ac3e90f7064955692/fighter-art.zip) directly into it. The folder should contain `hires.txt` and 63 PNG files.
 
 | Control | Action |
 | --- | --- |
