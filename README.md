@@ -1,60 +1,65 @@
 <h1 align="center">Super Mario World - Smash</h1>
 
-<p align="center"><strong>v0.23 &nbsp; · &nbsp; SNES &nbsp; · &nbsp; 20 starters + 5 unlockable fighters</strong></p>
+<p align="center"><strong>v0.27 &nbsp; · &nbsp; By ZealotMedia &nbsp; · &nbsp; SNES &nbsp; · &nbsp; 25 fighters</strong></p>
 
-Take Ryu through Yoshi’s Island, race through a Ghost House as Sonic or face Bowser as Samus. Pick a fighter from the SNES and Mega Drive roster and the others turn up as rivals across the original Super Mario World campaign.
+Ride Yoshi as Earthworm Jim, throw a Hadouken at Kirby or climb Iggy’s castle fence as Sonic. Pick one fighter for the original Super Mario World campaign and the rest can turn up as rivals. You know where the first Koopa used to be. Who’s waiting there this time?
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/copperfieldmedia/super-mario-world-smash/fb4cd8c0a8a872c23832e95339ad324368b9f7d5/Super%20Mario%20World%20-%20Smash.sfc"><img src="https://img.shields.io/badge/Download_ROM-SFC_%C2%B7_4_MiB-ffdf62?style=for-the-badge&amp;labelColor=211c32" height="48" alt="Download the complete v0.23 ROM (SFC, 4 MiB)"></a>
+  <a href="https://raw.githubusercontent.com/copperfieldmedia/super-mario-world-smash/22ca24020b8a8194aa071e3a04bebd9a3c9bcddc/Super%20Mario%20World%20-%20Smash.sfc"><img src="https://img.shields.io/badge/Download_ROM-SFC_%C2%B7_4_MiB-ffdf62?style=for-the-badge&amp;labelColor=211c32" height="42" alt="Download the v0.27 ROM · SFC · 4 MiB"></a>
   &nbsp;
-  <a href="https://raw.githubusercontent.com/copperfieldmedia/super-mario-world-smash/fb4cd8c0a8a872c23832e95339ad324368b9f7d5/fighter-art.zip"><img src="https://img.shields.io/badge/Download_texture_pack-ZIP_%C2%B7_38.2_MiB-d8c7ff?style=for-the-badge&amp;labelColor=211c32" height="48" alt="Download the optional v0.23 texture pack (ZIP, 38.2 MiB)"></a>
+  <a href="https://raw.githubusercontent.com/copperfieldmedia/super-mario-world-smash/22ca24020b8a8194aa071e3a04bebd9a3c9bcddc/fighter-art.zip"><img src="https://img.shields.io/badge/Download_texture_pack-ZIP_%C2%B7_40.5_MiB-d8c7ff?style=for-the-badge&amp;labelColor=211c32" height="42" alt="Download the optional v0.27 texture pack · ZIP · 40.5 MiB"></a>
 </p>
 
-<p align="center">The ROM plays on its own. The optional artwork needs a compatible HD-pack core.</p>
+<p align="center">The ROM plays on its own. The optional artwork needs an HD-pack-compatible core.</p>
 
 <p align="center">
-  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v020/hadouken.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v020/hadouken-detail.png" alt="Ryu fires a blue Hadouken at Link as Mega Man X and Sonic approach." width="100%"></a>
+  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v027/title.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v027/title.png" width="48%" alt="Earthworm Jim and Donkey Kong on the v0.27 title screen."></a>
+  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v027/select.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v027/select.png" width="48%" alt="Fighter Select with Earthworm Jim highlighted."></a>
 </p>
 
-*Ryu fires a Hadouken at Link, with Mega Man X and Sonic right behind him. This matchup was staged in-game.*
+<p align="center"><strong><a href="https://super-mario-world-smash.copperfield222.chatgpt.site/">Game page</a> &nbsp; · &nbsp; <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/#screenshots">Screenshot gallery</a> &nbsp; · &nbsp; <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v027/jim-practice.mp4">Watch Jim score 14 KOs</a></strong></p>
 
-## What’s new in v0.23
+## Two ways to play
 
-Press **R** at the title screen or fighter grid to open **Clear Records**. Choose a fighter and press **A** to see their animated card. A gold star marks a win against Bowser. A medal marks all 96 exits with that fighter. The counter tracks different winners across all three files.
+**Campaign** — Choose from 20 starters. Your fighter stays with that save all the way to Bowser. Highlight a locked portrait to see which fighter can unlock it by beating Bowser. A gold star marks each champion and a medal marks all 96 exits with one fighter.
 
-- The title demo rotates through the roster and brings back your last champion.
-- The fighter grid has animated portraits, selection sounds and hints for locked fighters.
-- After the rescue, your fighter celebrates and reveals any new unlock before the credits.
-- Collect all 25 stars to earn two gold stars on the title screen and unlock **Sound Test**. Press **Y** in Records, then **L**, **R** or **A** to hear move and victory sounds.
-
-Existing saves keep their progress. Wins from earlier versions don’t automatically add stars. Erasing a save slot keeps your stars, medals and unlocks.
-
-## In the game
+**Practice** — Press **L** at the title for a quick run without using a save slot. Start with three HP and one rival. Every four KOs or 20 seconds, the arena can send in another opponent, up to twelve at once. Press **R** at the title to compare the personal bests of all 25 fighters.
 
 <p align="center">
-  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v020/saddle.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v020/saddle-detail.png" alt="Samus fires her arm cannon from Yoshi’s back in midair above a berry bush." width="48%"></a>
-  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v020/spin.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v020/spin-detail.png" alt="Sonic curls into a blue ball beside a yellow block as Mickey floats above." width="48%"></a>
+  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v027/duel.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v027/duel.png" width="48%" alt="Ryu fires a Hadouken at Kirby with Mega Man X and Donkey Kong close behind."></a>
+  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v027/arena.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v027/arena.png" width="48%" alt="The gold P1 marker tracks Jim in a twelve-rival wave."></a>
 </p>
+
+## New in v0.27
+
+- Jim takes on a rotating cast in the opening demo. Rivals can land hits, trade shots and knock each other out.
+- Every fighter has a selection sound and two course-clear routines. Jim still says “Groovy!” on his first clear. His second gets a double leap and “Whoopee!”
+- Rivals spread out in crowded practice rounds. The gold **P1** marker follows you through the scrum, even when you flash after a hit.
+- Underwater lightning leaves a trail of bubbles. Your explosions burst into stars, while rival bombs open into hollow diamonds.
+
 <p align="center">
-  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v020/kongs.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v020/kongs-detail.png" alt="Donkey Kong swims under Diddy Kong beside a school of fish." width="66%"></a>
-  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v020/castle.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v020/castle-detail.png" alt="Diddy Kong climbs a torchlit fence as a rival throws an axe from the other side." width="30%"></a>
+  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v027/lightning.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v027/lightning.png" width="48%" alt="Crono sends lightning through the water."></a>
+  <a href="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v027/victory.png"><img src="https://super-mario-world-smash.copperfield222.chatgpt.site/images/v027/victory.png" width="48%" alt="Link holds up a heart after clearing a course."></a>
 </p>
 
-*These gameplay shots were captured in Snes9x with the v0.20 texture pack. Select a screenshot for the full frame or [browse the gallery](https://super-mario-world-smash.copperfield222.chatgpt.site/#screenshots).*
+*These are in-game captures with the v0.27 texture pack. The Ryu matchup, twelve-rival wave and Link’s finish were set up in the emulator. Select any image for the full frame.*
 
-## How to play
+## Start playing
 
-1. Download [Super Mario World - Smash.sfc](https://raw.githubusercontent.com/copperfieldmedia/super-mario-world-smash/fb4cd8c0a8a872c23832e95339ad324368b9f7d5/Super%20Mario%20World%20-%20Smash.sfc) and open it in your SNES emulator.
-2. Choose an empty file. Use the **D-pad** to highlight a fighter and press **A** or **Start**. That fighter stays with the file.
-3. For the optional graphics upgrade, use an HD-pack-compatible Snes9x 2010 core. Create a folder named `Super Mario World - Smash.hdpack` beside the ROM. Extract [fighter-art.zip](https://raw.githubusercontent.com/copperfieldmedia/super-mario-world-smash/fb4cd8c0a8a872c23832e95339ad324368b9f7d5/fighter-art.zip) directly into it. You should see `hires.txt` and 59 PNG files inside that folder.
+1. Download [Super Mario World - Smash.sfc](https://raw.githubusercontent.com/copperfieldmedia/super-mario-world-smash/22ca24020b8a8194aa071e3a04bebd9a3c9bcddc/Super%20Mario%20World%20-%20Smash.sfc) and open it in your SNES emulator.
+2. Pick an empty file. Highlight a fighter with the **D-pad**, then press **A** or **Start** to commit. Press **L** first to try that fighter in Practice.
+3. For more detailed sprites, use an HD-pack-compatible Snes9x 2010 core. Create a folder called `Super Mario World - Smash.hdpack` beside the ROM. Extract the matching [fighter-art.zip](https://raw.githubusercontent.com/copperfieldmedia/super-mario-world-smash/22ca24020b8a8194aa071e3a04bebd9a3c9bcddc/fighter-art.zip) directly into it. The folder should contain `hires.txt` and 63 PNG files.
 
 | Control | Action |
 | --- | --- |
 | D-pad | Move or aim a ranged attack |
 | B / A | Jump / spin-jump |
 | X or Y | Run or carry |
-| L / R | Two signature moves per guest. Mario keeps his camera controls. |
-| R at title or fighter select | Open Clear Records |
-| A / X in Records | View a fighter’s card / go back |
+| L / R | Use a guest’s two signature moves. Mario keeps his camera controls. |
+| Select in Practice | Leave the arena |
+| R at the title or fighter grid | Open Clear Records |
+| A / X in Records | Open a fighter’s card / go back |
 
-Independent fan project. The original characters, artwork and sounds belong to their respective owners.
+Earn all 25 stars to unlock **Sound Test**. Press **Y** in Records, then use **Start** for the introduction, **L** and **R** for moves, **A** for the first victory sound and **B** for the alternate.
+
+Independent fan project by ZealotMedia. The original characters, artwork and sounds belong to their respective owners.
